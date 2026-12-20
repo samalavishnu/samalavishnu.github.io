@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Samala Vishnu Teja: Portfolio
 
 Static portfolio site (HTML + CSS + vanilla JS). No build step, so it works on GitHub Pages as is.
@@ -26,7 +25,7 @@ git push -u origin main
 - **Colors:** edit the CSS variables at the top of `css/style.css`.
 - **Phone number:** left off on purpose since the site is public. Add it in the Contact section if you want.
 - **Preview locally:** `python3 -m http.server` then open http://localhost:8000
-=======
+- 
 # Samala Vishnu Teja: portfolio
 
 React + Vite portfolio, deployed to GitHub Pages by `.github/workflows/deploy.yml`.
@@ -38,4 +37,3 @@ npm run build   # production build in dist/
 ```
 
 Edit your content in `src/data.js`.
->>>>>>> 570901ac72270479e83fafeb933f7bff2f81dde0
