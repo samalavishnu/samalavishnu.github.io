@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samala Vishnu Teja | Full-Stack & AI/ML Developer</title>
+<meta name="description" content="Portfolio of Samala Vishnu Teja, B.Tech CSE (AI & ML) student building full-stack apps with Java Spring Boot, React and Node.js, and exploring federated learning.">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Samala Vishnu Teja | Full-Stack & AI/ML Developer">
+<meta property="og:description" content="Java, Spring Boot, MERN and applied AI/ML projects.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%236366f1'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>VT</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">VT<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="theme" aria-label="Toggle theme">◐</button>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-text reveal">
+    <p class="eyebrow">👋 Hello, I'm</p>
+    <h1>Samala <span class="grad">Vishnu Teja</span></h1>
+    <h2 class="typed-wrap"><span id="typed"></span><span class="caret">|</span></h2>
+    <p class="lead">B.Tech CSE (AI &amp; ML) student from Warangal, building full-stack apps with Spring Boot, React and Node.js, and researching privacy-preserving federated learning.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn ghost" href="#resume">Download Resume ↓</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/samalavishnu" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a>
+      <a href="https://www.linkedin.com/in/vishnu-teja-6756b52b8" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="mailto:018vishnuteja@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.3.5L12 11.9 19.7 6H4.3zM20 7.9l-7.4 5.7a1 1 0 0 1-1.2 0L4 7.9V18.5a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V7.9z"/></svg></a>
+    </div>
+  </div>
+  <div class="hero-art reveal">
+    <div class="avatar">
+      <!-- Replace this block with: <img src="assets/photo.jpg" alt="Vishnu Teja"> -->
+      <span>VT</span>
+    </div>
+    <div class="chip c1">☕ Java</div>
+    <div class="chip c2">⚛ React</div>
+    <div class="chip c3">🐍 Python</div>
+    <div class="chip c4">🍃 MongoDB</div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll down">⌄</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <h2 class="title reveal"><small>01</small> About Me</h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm a B.Tech Computer Science Engineering (AI &amp; ML) student at KITSW, graduating in 2027, and I'm looking for a <strong>Trainee Software Developer</strong> role in Java/Python.</p>
+        <p>I enjoy building complete products: secure REST APIs with JWT and role-based access, clean responsive React frontends, and relational or document databases underneath. I care about solid fundamentals (OOP, DBMS, debugging) and good documentation, such as API references and Postman test guides.</p>
+        <p>On the research side, I'm working on federated learning for medical image classification, comparing how privacy-preserving training stacks up against centralized models. I'm eager to grow into cloud and data engineering next.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b data-count="3">0</b><span>Major projects</span></div>
+        <div class="stat"><b data-count="26">0</b><span>REST endpoints documented</span></div>
+        <div class="stat"><b data-count="10" data-suffix=".0">0</b><span>SSC GPA</span></div>
+        <div class="stat"><b data-count="2027">0</b><span>Graduating</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="alt">
+  <div class="wrap">
+    <h2 class="title reveal"><small>02</small> Skills</h2>
+    <div class="skill-grid">
+      <article class="card reveal"><h3>💻 Programming</h3><div class="tags"><span>Java</span><span>Python</span><span>SQL</span><span>C/C++</span><span>Web Programming</span></div></article>
+      <article class="card reveal"><h3>🧠 Core CS</h3><div class="tags"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>DBMS</span><span>Debugging</span></div></article>
+      <article class="card reveal"><h3>🌐 Web &amp; Backend</h3><div class="tags"><span>Spring Boot</span><span>REST APIs</span><span>Node.js</span><span>Express.js</span><span>React</span><span>Vite</span><span>JPA/Hibernate</span><span>JWT Auth</span></div></article>
+      <article class="card reveal"><h3>🗄️ Databases</h3><div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>Supabase</span></div></article>
+      <article class="card reveal"><h3>🤖 AI &amp; ML</h3><div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>Image Classification</span><span>Federated Learning</span></div></article>
+      <article class="card reveal"><h3>☁️ Cloud &amp; Tools</h3><div class="tags"><span>AWS</span><span>Vercel</span><span>Git</span><span>GitHub</span><span>Postman</span><span>API Documentation</span></div></article>
+    </div>
+    <div class="soft reveal">
+      <h3>Professional strengths</h3>
+      <div class="tags"><span>Problem-solving</span><span>Rapid prototyping</span><span>Technical documentation</span><span>Teamwork</span><span>Communication</span><span>Time management</span><span>Eager to learn</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <h2 class="title reveal"><small>03</small> Experience</h2>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <div class="dot"></div>
+        <div class="t-card">
+          <span class="date">29 May 2026 – 29 Jul 2026</span>
+          <h3>MERN Stack Engineer Intern</h3>
+          <h4>Blackbucks Education Pvt. Ltd.</h4>
+          <p>Completed an 8-week internship with structured training, practical assignments and project-based MERN learning. Delivered the <strong>Mentor-Mentee platform</strong> (React, Node.js/Express, MongoDB) as the primary project.</p>
+          <span class="badge">Certificate ID: BBEDINT2026ST04935</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="alt">
+  <div class="wrap">
+    <h2 class="title reveal"><small>04</small> Projects</h2>
+    <div class="filters reveal" id="filters">
+      <button class="active" data-f="all">All</button>
+      <button data-f="fullstack">Full-Stack</button>
+      <button data-f="ai">AI / ML</button>
+    </div>
+    <div class="proj-grid">
+      <article class="proj reveal" data-cat="fullstack">
+        <div class="proj-top"><span class="ico">🛠️</span><span class="kind">Full-Stack</span></div>
+        <h3>Worker Connect</h3>
+        <p class="sub">Smart Service Marketplace Platform</p>
+        <ul>
+          <li>Spring Boot backend with JWT security and JPA/Hibernate on Supabase PostgreSQL.</li>
+          <li>Separate Admin, Worker and User roles across ~15–16 relational tables.</li>
+          <li>React 18 + Vite frontend with Razorpay payments and WebSocket/STOMP notifications.</li>
+          <li>Documented with a 26-endpoint REST API reference and a Postman testing guide.</li>
+        </ul>
+        <div class="tags"><span>Spring Boot</span><span>React 18</span><span>PostgreSQL</span><span>JWT</span><span>WebSocket</span><span>Razorpay</span></div>
+        <div class="links"><a href="https://github.com/samalavishnu" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj reveal" data-cat="fullstack">
+        <div class="proj-top"><span class="ico">🤝</span><span class="kind">MERN</span></div>
+        <h3>Mentor-Mentee Matching Platform</h3>
+        <p class="sub">Connects mentors and mentees by skills &amp; goals</p>
+        <ul>
+          <li>Matches users by skills, interests and career goals.</li>
+          <li>JWT authentication, role-based access control and MongoDB-backed REST APIs.</li>
+          <li>Responsive profile, mentor discovery and session scheduling interfaces.</li>
+          <li>Built with a disciplined Git/GitHub workflow; deployed on Vercel.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Vercel</span></div>
+        <div class="links"><a href="https://mentor-mentee-frontend.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/samalavishnu" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj reveal" data-cat="ai">
+        <div class="proj-top"><span class="ico">🩻</span><span class="kind">AI / ML · Research</span></div>
+        <h3>Privacy-Preserving Federated Learning</h3>
+        <p class="sub">Medical image classification (tuberculosis chest X-rays)</p>
+        <ul>
+          <li>Models: GoogLeNet, MobileNetV4 and TinyViT.</li>
+          <li>Compares centralized training with FedAvg, FedSGD, Adaptive, FedAdam and FedProx.</li>
+          <li>Evaluated on IID and non-IID data, with and without differential privacy.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>Deep Learning</span><span>Federated Learning</span><span>Differential Privacy</span></div>
+        <div class="links"><span class="wip">🚧 In progress</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <h2 class="title reveal"><small>05</small> Education</h2>
+    <div class="timeline">
+      <div class="t-item reveal"><div class="dot"></div><div class="t-card">
+        <span class="date">2023 – 2027</span><h3>B.Tech, CSE (AI &amp; ML)</h3>
+        <h4>Kakatiya Institute of Technology and Science, Hanamkonda</h4><span class="badge">CGPA 7.33</span></div></div>
+      <div class="t-item reveal"><div class="dot"></div><div class="t-card">
+        <span class="date">2021 – 2023</span><h3>Senior Secondary (XII), MPC</h3>
+        <h4>Sri Chaitanya Junior College, Hyderabad</h4><span class="badge">78.5%</span></div></div>
+      <div class="t-item reveal"><div class="dot"></div><div class="t-card">
+        <span class="date">2020 – 2021</span><h3>Secondary School Certificate (SSC)</h3>
+        <h4>Aryabhatta Concept School, Hanamkonda</h4><span class="badge">GPA 10.0</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="alt">
+  <div class="wrap center">
+    <h2 class="title reveal">Download my Resume</h2>
+    <p class="muted reveal">Pick the version that fits the role.</p>
+    <div class="res-grid">
+      <a class="res reveal" href="assets/Vishnu_Teja_Resume_Software-Developer.docx" download>
+        <b>💼 Software Developer</b><span>Java / Python · Full-stack · Internship</span><em>Download .docx ↓</em></a>
+      <a class="res reveal" href="assets/Vishnu_Teja_Resume_AI-ML.docx" download>
+        <b>🤖 AI / ML &amp; Engineering</b><span>DSA · ML · Federated learning</span><em>Download .docx ↓</em></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <h2 class="title reveal"><small>06</small> Get in Touch</h2>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="lead">I'm open to trainee and internship opportunities in software development. Send a message and I'll get back to you.</p>
+        <ul class="info">
+          <li>📍 Warangal, Telangana, India</li>
+          <li>✉️ <a href="mailto:018vishnuteja@gmail.com">018vishnuteja@gmail.com</a></li>
+          <li>🐙 <a href="https://github.com/samalavishnu" target="_blank" rel="noopener">github.com/samalavishnu</a></li>
+          <li>💼 <a href="https://www.linkedin.com/in/vishnu-teja-6756b52b8" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <form class="form reveal" id="form">
+        <input id="fname" placeholder="Your name" required>
+        <input id="femail" type="email" placeholder="Your email" required>
+        <textarea id="fmsg" rows="5" placeholder="Your message" required></textarea>
+        <button class="btn primary" type="submit">Send Message ✉</button>
+        <small class="muted">Opens your email app with the message pre-filled.</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Samala Vishnu Teja · Built with HTML, CSS &amp; JavaScript</p>
+</footer>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
